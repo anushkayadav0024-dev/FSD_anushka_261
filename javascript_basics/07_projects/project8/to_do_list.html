@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="to_do_list.css">
+</head>
+<body>
+    <main class="container">
+        <section class="todo-app" aria-labelledby="todo-title">
+            <h1 id="todo-title">To-Do List <span aria-hidden="true">📋</span></h1>
+            <form class="row" id="task-form">
+                <input type="text" id="input-box" placeholder="Add your text" aria-label="Add a task">
+                <button type="submit">Add</button>
+            </form>
+            <ul id="list-container">
+            </ul>
+        </section>
+    </main>
+    <script src="to_do_list.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    background:linear-gradient(135deg,#263a80,#4e1f72);
+    padding:80px 20px;
+}
+
+.todo-app{
+    width:100%;
+    max-width:540px;
+    background:#fff;
+    margin:0 auto;
+    padding:40px 30px 55px;
+    border-radius:12px;
+    box-shadow:0 12px 35px rgb(20 15 50 / 18%);
+}
+
+.todo-app h1{
+    color:#002765;
+    display:flex;
+    align-items:center;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.todo-app h1 span{
+    margin-left:10px;
+    font-size:24px;
+}
+
+.row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-radius:30px;
+    background:#edeef0;
+    padding-left:20px;
+    margin-bottom:25px;
+}
+
+.row input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+    padding:16px 10px;
+    font-size:14px;
+    color:#312929;
+}
+
+.row button{
+    border:none;
+    outline:none;
+    background:#ff5945;
+    color:#fff;
+    padding:16px 48px;
+    cursor:pointer;
+    border-radius:40px;
+    font-size:16px;
+    transition:background-color 150ms ease;
+}
+
+.row button:hover{
+    background:#ed4b38;
+}
+
+ul li{
+    list-style:none;
+    font-size:17px;
+    position:relative;
+    min-height:44px;
+    padding:12px 45px 12px 48px;
+    user-select:none;
+    cursor:pointer;
+}
+
+ul li::before{
+    content:'';
+    position:absolute;
+    height:26px;
+    width:26px;
+    border:2px solid #dedede;
+    border-radius:50%;
+    top:9px;
+    left:8px;
+}
+
+ul li.checked{
+    color:#555;
+    text-decoration:line-through;
+}
+
+ul li.checked::before{
+    content:'✓';
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-color:#ff694b;
+    background:#ff694b;
+    color:#fff;
+    font-size:16px;
+    text-decoration:none;
+}
+
+ul li button,
+ul li span{
+    position:absolute;
+    right:0;
+    top:2px;
+    width:36px;
+    height:36px;
+    border:0;
+    background:transparent;
+    color:#555;
+    font-size:22px;
+    text-align:center;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+ul li button:hover,
+ul li span:hover{
+    background:#edeef0;
+}
+
+@media (max-width:480px){
+    .container{
+        padding:40px 16px;
+    }
+
+    .todo-app{
+        padding:30px 20px 40px;
+    }
+
+    .row button{
+        padding:15px 28px;
+    }
+}
